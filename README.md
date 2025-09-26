@@ -19,7 +19,7 @@ cd background-remover
 npm install
 
 *-Run development server:*
-npm run dev
+npm start
 
 **Usage**
 

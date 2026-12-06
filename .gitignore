@@ -25,3 +25,16 @@ Thumbs.db
 .env.*.local
 
 desktop.ini
+
+# Keep secrets and generated files out of git
+node_modules/
+.env.*
+!.env.example
+!.env.sample
+dist/
+.next/
+__pycache__/
+*.pyc
+venv/
+.venv/
+.claude/settings.local.json
